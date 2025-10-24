@@ -1,0 +1,27 @@
+{
+  "name": "openai-api-hello-world",
+  "version": "1.0.0",
+  "description": "Mini AI Programming Assignment - OpenAI API Hello World",
+  "main": "hello_world.ts",
+  "scripts": {
+    "start": "tsx hello_world.ts",
+    "build": "tsc hello_world.ts"
+  },
+  "keywords": [
+    "openai",
+    "api",
+    "hello-world",
+    "agents"
+  ],
+  "author": "Brian Hayward",
+  "license": "MIT",
+  "dependencies": {
+    "@openai/agents": "^0.0.7",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
